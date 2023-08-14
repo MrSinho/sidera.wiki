@@ -1,6 +1,6 @@
 A 3d representation of of the Gaia (Early) Data Release 3 Universe Model data uploaded by the European Space Agency.
 
-![](media/alphafe_age_mass.png)
+![](./media/alphafe_age_mass.png)
 
 ---
 
@@ -8,11 +8,11 @@ A 3d representation of of the Gaia (Early) Data Release 3 Universe Model data up
 
 Programs and libraries are frequently being tested on Windows 11, and Linux Mint (wsl and physical machine) with different compilers (`MSVC`, `gcc`), and hardware configurations (`RX580 4GB GDDR5`, `Radeon V Carrizo 500MB`).
 
- ![](media/age_cf.png)
+ ![](./media/age_cf.png)
 
 ---
 
- ![]media/age_cf.png)
+ ![](./media/age_cf.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: age; shade type: animated_
 
 ---
@@ -25,7 +25,7 @@ _x: right ascension; y: declination; z: barycentric distance; view mode: polar; 
  * Graphics settings options: view modes (cartesian, polar), shade types (pixel, circle, cloud, animated cloud), see [`settings.smd`](./gaia-universe-model/smd/settings.smd). 
  * Easily add new graphics features using the [`Vulkan API`](https://www.vulkan.org/) through [`shvulkan`](https://github.com/mrsinho/shvulkan)
 
- ![](media/logg_cf.png)
+ ![](./media/logg_cf.png)
 
 ---
 
