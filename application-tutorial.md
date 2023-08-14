@@ -1,4 +1,4 @@
-## * Run executable
+## Run executable
 
 Starting from the root directory of the program, go to `gaia-universe-model/os/bin` and run the `gaia-universe-model` executable file.
 
