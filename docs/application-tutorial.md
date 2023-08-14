@@ -18,7 +18,7 @@ cd gaia-universe-model/linux/bin
 ./gaia-universe-model
 ```
 
-![](/docs/media/gaia-universe-model-startup.png)
+![](./media/gaia-universe-model-startup.png)
 
 ---
 
