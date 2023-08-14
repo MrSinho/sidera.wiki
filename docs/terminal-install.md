@@ -15,7 +15,7 @@ python export-application.py name=gaia-universe-model target=EXECUTABLE path=../
 
 if you get a python syntax error, try specifying the python version (must be 3.0 or greater).
 
-![](media/mass_feh_age_polar__agecf.png)
+![](/docs/media/mass_feh_age_polar__agecf.png)
 
 
 On Windows:
@@ -61,7 +61,7 @@ cd gaia-universe-model/
 cp ini.smd linux/bin/ini.smd
 ```
 
-![](media/age_mass_feh__fehcf_cartesian.png)
+![](/docs/media/age_mass_feh__fehcf_cartesian.png)
 
 ---
 
@@ -107,7 +107,7 @@ cd gaia-universe-model/linux/bin
 ./gaia-universe-model
 ```
 
-![](media/gaia-universe-model-startup.png)
+![](/docs/media/gaia-universe-model-startup.png)
 
 ---
 

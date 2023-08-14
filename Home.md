@@ -1,10 +1,3 @@
-# gaia-universe-model
-
-_Check the linux and windows build logs:_
-
-[![linux_badge](.shci/linux/exit_code.svg)](.shci/linux/log.md)
-[![windows_badge](.shci/windows/exit_code.svg)](.shci/windows/log.md)
-
 A 3d representation of of the Gaia (Early) Data Release 3 Universe Model data uploaded by the European Space Agency.
 
 ![](docs/media/alphafe_age_mass.png)
@@ -15,17 +8,11 @@ A 3d representation of of the Gaia (Early) Data Release 3 Universe Model data up
 
 Programs and libraries are frequently being tested on Windows 11, and Linux Mint (wsl and physical machine) with different compilers (`MSVC`, `gcc`), and hardware configurations (`RX580 4GB GDDR5`, `Radeon V Carrizo 500MB`).
 
- ![](docs/media/age_cf.png)
+ ![](/docs/media/age_cf.png)
 
 ---
 
-## Documentation
-
- * [`Quick install`](/docs/quick-install.md)
- * [`Terminal install`](/docs/terminal-install.md)
- * [`Application tutorial`](/docs/application-tutorial.md)
-
- ![](media/age_cf.png)
+ ![]/docs/media/age_cf.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: age; shade type: animated_
 
 ---

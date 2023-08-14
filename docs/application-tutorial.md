@@ -18,7 +18,7 @@ cd gaia-universe-model/linux/bin
 ./gaia-universe-model
 ```
 
-![](media/gaia-universe-model-startup.png)
+![](/docs/media/gaia-universe-model-startup.png)
 
 ---
 
@@ -65,10 +65,10 @@ UINT32    ^^ 1    !! celestial_body_count    --> 1000000    ***
 
 Save the file and refresh the application source settings with `LEFT_CTRL + R` (`R` stands for reload).
 
-![](media/30million.png)
+![](/docs/media/30million.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: teff; shade type: animated; 30 million celestial bodies_
 
-![](media/1million.png)
+![](/docs/media/1million.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: teff; shade type: animated; 1 million celestial bodies_
 
 ### 3.2 Customize xyz parameters
@@ -152,13 +152,13 @@ STR1024   ^^ 1    !! color_filter    --> TEFF    ***
 
 Save the file and refresh the application source settings with `LEFT_CTRL + R`.
 
-![](media/logg_cf_pixel.png)
+![](/docs/media/logg_cf_pixel.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: logg; shade type: pixel_
 
-![](media/radius_cf_pixel.png)
+![](/docs/media/radius_cf_pixel.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: radius; shade type: pixel_
 
-![](media/random_color_seedcf.png)
+![](/docs/media/random_color_seedcf.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: random color; shade type: pixel_
 
 
@@ -185,7 +185,7 @@ STR1024   ^^ 1    !! view_mode     --> POLAR    ***
 
 Save the file and refresh the application graphics settings with `LEFT_CTRL + G` (`G` stands for graphics).
 
-![](media/age_mass_feh__fehcf_cartesian.png)
+![](/docs/media/age_mass_feh__fehcf_cartesian.png)
 _x: age; y: mass; z: feh; view mode: cartesian; color filter: feh; shade type: pixel. As you can see, there is a correlation between a star's mass, age, and abundance of Fe particles, and only some combinations of parameters are possible (there are colorful and dark regions)_
 
 ### 4.2 Change shading mode
@@ -207,10 +207,10 @@ STR1024   ^^ 1    !! shade_type    --> ANIMATED    ***
 
 Save the file and refresh the application graphics settings with `LEFT_CTRL + G`.
 
-![](media/logg_cf.png)
+![](/docs/media/logg_cf.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: logg; shade type: animated_
 
-![](media/age_cf.png)
+![](/docs/media/age_cf.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: age; shade type: animated_
 
 ---
