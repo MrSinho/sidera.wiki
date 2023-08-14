@@ -1,6 +1,4 @@
-# gaia-universe-model application tutorial
-
-## 1. Run executable
+## Run executable
 
 Starting from the root directory of the program, go to `gaia-universe-model/os/bin` and run the `gaia-universe-model` executable file.
 
@@ -22,7 +20,7 @@ cd gaia-universe-model/linux/bin
 
 ---
 
-## 2. Camera properties and text-based interface
+## Camera properties and text-based interface
 
 You can move around the 3d universe using the `WASD` keys. To set the camera speed, press the keys from `1` to `5`. To change the fov angle (in radians), use the `Z` (increse) and `X` keys. To save current the camera properties (position, rotation, fov, etc.) press `LEFT_CTRL + F`. To load the last saved camera interface, press `LEFT_CTRL + L`. 
 
@@ -45,11 +43,11 @@ The camera position is in parsecs (`pc`).
 
 ---
 
-## 3. Edit source settings
+## Edit source settings
 
 Editing the gaia universe model source settings means reading new data and different celestial body properties. Open the settings file located at `gaia-universe-model/smd/settings.smd` file (for more information about the smd file format, visit the [`smd repository`](https://github.com/mrsinho/smd)).
 
-### 3.1 Change number of celestial bodies
+### Change number of celestial bodies
 
 You can increase or decrease the number of celestial bodies to read, and the amount of data to render on the screen. You can achieve this by changing one variable in the `settings.smd` file:
 
@@ -71,7 +69,7 @@ _x: right ascension; y: declination; z: barycentric distance; view mode: polar; 
 ![](/docs/media/1million.png)
 _x: right ascension; y: declination; z: barycentric distance; view mode: polar; color filter: teff; shade type: animated; 1 million celestial bodies_
 
-### 3.2 Customize xyz parameters
+### Customize xyz parameters
 
 You can submit to the GPU at maximum three default celestial body parameters, which will be then plotted in the 3d environment. By default, the celestial body right ascension, declination and barycentric distance will be respectively set at x, y, and z parameters.
 
@@ -127,7 +125,7 @@ To change the mode data is projected in the 3d world, see the [`set-view-mode`](
 
 Save the file and refresh the application source settings with `LEFT_CTRL + R`.
 
-### 3.3 Customize color filter
+### Customize color filter
 
 The color filter of a celestial body is an extra parameter submitted to the GPU, which affects the color of each celestial body depending on its value. Higher values will increase the green and blue channels of the celestial body color. Here you can find the supported color filter parameters:
 
@@ -164,11 +162,11 @@ _x: right ascension; y: declination; z: barycentric distance; view mode: polar; 
 
 ---
 
-## 4. Edit graphics settings
+## Edit graphics settings
 
 When you change the gaia universe model graphics settings you are not reading new celestial bodies parameters, but you're only changing the way the same data appears on the screen. Open the settings file located at `gaia-universe-model/smd/settings.smd` file (for more information about the smd file format, visit the [`smd repository`](https://github.com/mrsinho/smd)).
 
-### 4.1 Set view mode
+### Set view mode
 
 A polar projection mode is optimal when reading right ascension, declination and barycentric distance as xyz parameters. This way what you see on the screen is actually the true representation of the night sky. Plotting data on a cartesian diagram allows finding out some correlation between the xyz celestial body parameters:
 
@@ -188,7 +186,7 @@ Save the file and refresh the application graphics settings with `LEFT_CTRL + G`
 ![](/docs/media/age_mass_feh__fehcf_cartesian.png)
 _x: age; y: mass; z: feh; view mode: cartesian; color filter: feh; shade type: pixel. As you can see, there is a correlation between a star's mass, age, and abundance of Fe particles, and only some combinations of parameters are possible (there are colorful and dark regions)_
 
-### 4.2 Change shading mode
+### Change shading mode
 
 This is pure aestetics. Stars can be represented as dots (pixels), circles, clouds, or animated clouds:
 

@@ -1,8 +1,4 @@
-# Install gaia-universe-model using terminal
-
----
-
-## 1. Clone and build (cmake)
+## Clone and build (cmake)
 
 To generate the CMake targets, open the terminal with admin/root permission and run the following commands:
 
@@ -41,7 +37,7 @@ The linux binaries are compiled at gaia-universe-model/linux/bin
 
 ---
 
-## 2. Move ini file
+## Move ini file
 
 The engine needs to know where to locate the universe model assets path, and some general properties of the application: 
 
@@ -65,7 +61,7 @@ cp ini.smd linux/bin/ini.smd
 
 ---
 
-## 3. Download Gaia Data Release binaries
+## Download Gaia Data Release binaries
 
 > Note: the following step needs a python3.11+ interpreter to be already installed in your system.
 
@@ -89,7 +85,7 @@ sudo bash download-release.sh
 
 ---
 
-## 4. Run executable
+## Run executable
 
 Starting from the root directory of the program, go to `gaia-universe-model/os/bin` and run the `gaia-universe-model` executable file.
 
@@ -111,7 +107,7 @@ cd gaia-universe-model/linux/bin
 
 ---
 
-## 5. How to use gaia-universe-model application
+## How to use gaia-universe-model application
 
 See the guide at [docs/application-tutorial.md](application-tutorial.md)
 
