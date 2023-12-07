@@ -1,7 +1,8 @@
 ---
-title  : "sidera"
-draft  :  false
-toc    :  true
+title : "Readme"
+draft :  false
+toc   :  true
+weight: 1
 
 cascade:
     type: "docs"
