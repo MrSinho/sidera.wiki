@@ -1,3 +1,12 @@
+---
+title : "Sidera README"
+draft :  false
+toc   :  true
+
+cascade:
+    type: "docs"
+---
+
 A 3d representation of of the Gaia (Early) Data Release 3 Universe Model data uploaded by the European Space Agency.
 
 ![](./media/alphafe_age_mass.png)
