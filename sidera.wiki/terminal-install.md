@@ -1,3 +1,13 @@
+---
+title : "Terminal install"
+draft :  false
+toc   :  true
+weight:  2
+
+cascade:
+    type: "docs"
+---
+
 ## Clone and build (cmake)
 
 To generate the CMake targets, open the terminal with admin/root permission and run the following commands:
@@ -104,11 +114,5 @@ cd gaia-universe-model/linux/bin
 ```
 
 ![](./media/gaia-universe-model-startup.png)
-
----
-
-## How to use gaia-universe-model application
-
-See the guide at [docs/application-tutorial.md](application-tutorial.md)
 
 ---

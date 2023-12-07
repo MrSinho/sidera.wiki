@@ -1,3 +1,13 @@
+---
+title : "UI install"
+draft :  false
+toc   :  true
+weight:  3
+
+cascade:
+    type: "docs"
+---
+
 ## Run shinstaller
 
 Just download, and extract the [`shinstaller`](https://github.com/MrSinho/gaia-universe-model/releases/latest) zip file included in the [_Gaia Universe Model latest release_](https://github.com/MrSinho/gaia-universe-model/releases/latest). After running the executable (or the python script for linux users), an interface similar to this one will appear on your Desktop (the version name might be different):
@@ -29,7 +39,3 @@ Starting from the root directory of the program, go to `gaia-universe-model/wind
 ![](./media/gaia-universe-model-startup.png)
 
 ---
-
-## How to use gaia-universe-model application
-
-See the guide at [docs/application-tutorial.md](application-tutorial.md)

@@ -1,1 +1,0 @@
-Sinho Pascal, 2023

@@ -1,7 +1,8 @@
 ---
-title  : "home"
+title  : "Home"
 draft  :  false
 toc    :  true
+weight :  1
 editURL: "https://github.com/mrsinho/sidera/wiki/home/_edit"
 
 

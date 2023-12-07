@@ -1,8 +1,7 @@
 ---
-title : "Readme"
+title : "sidera"
 draft :  false
 toc   :  true
-weight: 1
 
 cascade:
     type: "docs"
@@ -28,15 +27,15 @@ cascade:
 >}}
 
 {{< card
-  icon="arrow-right"
-  title="Quick install"
-  link="/docs/sidera/sidera.wiki/quick-install"
->}}
-
-{{< card
   icon="terminal"
   title="Terminal install"
   link="/docs/sidera/sidera.wiki/terminal-install"
+>}}
+
+{{< card
+  icon="arrow-right"
+  title="UI install"
+  link="/docs/sidera/sidera.wiki/ui-install"
 >}}
 
 {{< card

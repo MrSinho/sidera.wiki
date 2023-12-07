@@ -2,6 +2,7 @@
 title : "Application tutorial"
 draft :  false
 toc   :  true
+weight:  4
 
 cascade:
     type: "docs"
